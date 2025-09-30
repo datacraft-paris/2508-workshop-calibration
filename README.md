@@ -1,5 +1,9 @@
-# Trustable IA Workshop – Enhancing Calibration for Reliable AI Predictions
+<p align="center">
+  <img src="assets/datacraft_logo.svg" alt="Logo" width="337"/>
+</p>
+<br/>
 
+# WORKSHOP TRUSTABLE AI – MODEL CALIBRATION: RELIABLE MODEL PROBABILITIES - 2025/08/19
 
 
 ![License](https://img.shields.io/badge/license-MIT-green)
